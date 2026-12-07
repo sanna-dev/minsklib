@@ -24,12 +24,20 @@ export interface PortalXmlData {
   i18n: TranslationMap;
 }
 
-async function fetchXmlText(path: string): Promise<string> {
-  const response = await fetch(path, {
+async function fetchXmlText(fileName: string): Promise<string> {
+  // Убираем начальный слэш, если он передан (например, '/data/branches.xml' -> 'data/branches.xml')
+  const cleanPath = fileName.startsWith('/') ? fileName.slice(1) : fileName;
+  
+  // import.meta.env.BASE_URL при сборке подставит '/minsklib/'
+  // В режиме разработки (npm run dev) подставит '/'
+  const url = `${import.meta.env.BASE_URL}${cleanPath}`;
+
+  const response = await fetch(url, {
     headers: { Accept: 'application/xml, text/xml' },
   });
+  
   if (!response.ok) {
-    throw new Error(`Не удалось загрузить ${path} (${response.status})`);
+    throw new Error(`Не удалось загрузить ${url} (${response.status})`);
   }
   return response.text();
 }
@@ -37,12 +45,13 @@ async function fetchXmlText(path: string): Promise<string> {
 export async function loadPortalXmlData(): Promise<PortalXmlData> {
   const [branchesXml, eventsXml, newsXml, booksXml, servicesXml, i18nXml] =
     await Promise.all([
-      fetchXmlText('/data/branches.xml'),
-      fetchXmlText('/data/events.xml'),
-      fetchXmlText('/data/news.xml'),
-      fetchXmlText('/data/books.xml'),
-      fetchXmlText('/data/services.xml'),
-      fetchXmlText('/data/i18n.xml'),
+      // Передаем пути без начального слэша (или со слэшем — функция сама его уберет)
+      fetchXmlText('data/branches.xml'),
+      fetchXmlText('data/events.xml'),
+      fetchXmlText('data/news.xml'),
+      fetchXmlText('data/books.xml'),
+      fetchXmlText('data/services.xml'),
+      fetchXmlText('data/i18n.xml'),
     ]);
 
   return {
