@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/minsklib/', // <-- Добавлено для GitHub Pages
     plugins: [
       react(),
       tailwindcss(),
