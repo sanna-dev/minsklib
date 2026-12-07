@@ -1,0 +1,6 @@
+{
+  "name": "МинскЛиб",
+  "description": "Информационно-культурный портал городской библиотечной сети г. Минска (Центральная библиотека им. Янки Купалы и филиалы).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

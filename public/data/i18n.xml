@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<i18n>
+  <entry key="siteTitle">
+    <ru>МинскЛиб</ru>
+    <be>МінскЛіб</be>
+  </entry>
+  <entry key="siteSubtitle">
+    <ru>Городская библиотечная сеть</ru>
+    <be>Гарадская бібліятэчная сетка</be>
+  </entry>
+
+  <entry key="navHome">
+    <ru>Главная</ru>
+    <be>Галоўная</be>
+  </entry>
+  <entry key="navLibraries">
+    <ru>Наши библиотеки</ru>
+    <be>Нашы бібліятэкі</be>
+  </entry>
+  <entry key="navCentral">
+    <ru>Центральная библиотека им. Янки Купалы</ru>
+    <be>Цэнтральная бібліятэка імя Янкі Купалы</be>
+  </entry>
+  <entry key="navBranches">
+    <ru>Филиалы</ru>
+    <be>Філіялы</be>
+  </entry>
+  <entry key="navEventsGroup">
+    <ru>Мероприятия</ru>
+    <be>Мерапрыемствы</be>
+  </entry>
+  <entry key="navAfisha">
+    <ru>Афиша</ru>
+    <be>Афіша</be>
+  </entry>
+  <entry key="navNews">
+    <ru>Новости</ru>
+    <be>Навіны</be>
+  </entry>
+  <entry key="navServices">
+    <ru>Услуги</ru>
+    <be>Паслугі</be>
+  </entry>
+  <entry key="navBooks">
+    <ru>Книжная полка</ru>
+    <be>Кніжная паліца</be>
+  </entry>
+  <entry key="navContacts">
+    <ru>Контакты</ru>
+    <be>Кантакты</be>
+  </entry>
+
+  <entry key="btnLogin">
+    <ru>Вход</ru>
+    <be>Уваход</be>
+  </entry>
+  <entry key="btnRegister">
+    <ru>Регистрация</ru>
+    <be>Рэгістрацыя</be>
+  </entry>
+  <entry key="btnLogout">
+    <ru>Выйти</ru>
+    <be>Выйсці</be>
+  </entry>
+  <entry key="btnProfile">
+    <ru>Личный кабинет</ru>
+    <be>Асабісты кабінет</be>
+  </entry>
+
+  <entry key="heroBtnFindBook">
+    <ru>Книжная полка</ru>
+    <be>Кніжная паліца</be>
+  </entry>
+  <entry key="heroBtnChooseBranch">
+    <ru>Филиалы</ru>
+    <be>Філіялы</be>
+  </entry>
+
+  <entry key="secAfishaTitle">
+    <ru>Афиша</ru>
+    <be>Афіша</be>
+  </entry>
+  <entry key="secAfishaAll">
+    <ru>Вся афиша</ru>
+    <be>Уся афіша</be>
+  </entry>
+
+  <entry key="secNewsTitle">
+    <ru>Новости</ru>
+    <be>Навіны</be>
+  </entry>
+  <entry key="secNewsAll">
+    <ru>Все новости</ru>
+    <be>Усе навіны</be>
+  </entry>
+
+  <entry key="secBooksTitle">
+    <ru>Книжная полка</ru>
+    <be>Кніжная паліца</be>
+  </entry>
+  <entry key="secBooksAll">
+    <ru>Весь каталог</ru>
+    <be>Увесь каталог</be>
+  </entry>
+
+  <entry key="secMapTitle">
+    <ru>Наши библиотеки</ru>
+    <be>Нашы бібліятэкі</be>
+  </entry>
+
+  <entry key="allDays">
+    <ru>Все дни</ru>
+    <be>Усе дні</be>
+  </entry>
+  <entry key="dayMon">
+    <ru>Пн, 30 ноя</ru>
+    <be>Пн, 30 ліс</be>
+  </entry>
+  <entry key="dayTue">
+    <ru>Вт, 1 дек</ru>
+    <be>Аўт, 1 сне</be>
+  </entry>
+  <entry key="dayWed">
+    <ru>Ср, 2 дек</ru>
+    <be>Сер, 2 сне</be>
+  </entry>
+  <entry key="dayThu">
+    <ru>Чт, 3 дек</ru>
+    <be>Чац, 3 сне</be>
+  </entry>
+  <entry key="dayFri">
+    <ru>Пт, 4 дек</ru>
+    <be>Пят, 4 сне</be>
+  </entry>
+  <entry key="daySat">
+    <ru>Сб, 5 дек</ru>
+    <be>Суб, 5 сне</be>
+  </entry>
+  <entry key="daySun">
+    <ru>Вс, 6 дек</ru>
+    <be>Няд, 6 сне</be>
+  </entry>
+
+  <entry key="btnDetails">
+    <ru>Подробнее</ru>
+    <be>Падрабязней</be>
+  </entry>
+  <entry key="btnShowOnMap">
+    <ru>Показать на карте</ru>
+    <be>Паказаць на карце</be>
+  </entry>
+  <entry key="btnOpenYandexMaps">
+    <ru>Открыть в Яндекс.Картах</ru>
+    <be>Адкрыць у Яндэкс.Картах</be>
+  </entry>
+  <entry key="btnResetFilters">
+    <ru>Сбросить фильтры</ru>
+    <be>Скінуць фільтры</be>
+  </entry>
+  <entry key="btnBookFavoriteAdd">
+    <ru>Добавить в избранное</ru>
+    <be>Дадаць у абранае</be>
+  </entry>
+  <entry key="btnBookFavoriteRemove">
+    <ru>Убрать из избранного</ru>
+    <be>Прыбраць з абранага</be>
+  </entry>
+  <entry key="btnBookReserve">
+    <ru>Забронировать книгу</ru>
+    <be>Забраніраваць кнігу</be>
+  </entry>
+  <entry key="btnBookReserveShort">
+    <ru>Забронировать</ru>
+    <be>Забраніраваць</be>
+  </entry>
+  <entry key="btnBookReserved">
+    <ru>Отменить бронь</ru>
+    <be>Адмяніць бронь</be>
+  </entry>
+  <entry key="btnEventRegister">
+    <ru>Записаться на мероприятие</ru>
+    <be>Запісацца на мерапрыемства</be>
+  </entry>
+  <entry key="btnEventRegisterShort">
+    <ru>Записаться</ru>
+    <be>Запісацца</be>
+  </entry>
+  <entry key="btnEventRegistered">
+    <ru>Отменить запись</ru>
+    <be>Адмяніць запіс</be>
+  </entry>
+  <entry key="btnScrollTop">
+    <ru>Наверх</ru>
+    <be>Уверх</be>
+  </entry>
+
+  <entry key="searchBooksPlaceholder">
+    <ru>Поиск по названию или автору...</ru>
+    <be>Пошук па назве або аўтары...</be>
+  </entry>
+  <entry key="searchBranchesPlaceholder">
+    <ru>Поиск филиала по названию, улице или району...</ru>
+    <be>Пошук філіяла па назве, вуліцы або раёне...</be>
+  </entry>
+  <entry key="allGenres">
+    <ru>Все жанры</ru>
+    <be>Усе жанры</be>
+  </entry>
+  <entry key="allAuthors">
+    <ru>Все авторы</ru>
+    <be>Усе аўтары</be>
+  </entry>
+  <entry key="allBranches">
+    <ru>Все филиалы</ru>
+    <be>Усе філіялы</be>
+  </entry>
+  <entry key="allLibrariesOption">
+    <ru>Все библиотеки</ru>
+    <be>Усе бібліятэкі</be>
+  </entry>
+  <entry key="allDistricts">
+    <ru>Все районы</ru>
+    <be>Усе раёны</be>
+  </entry>
+  <entry key="allAges">
+    <ru>Любой возраст</ru>
+    <be>Любы ўзрост</be>
+  </entry>
+
+  <entry key="servicesFreeTab">
+    <ru>Бесплатные услуги</ru>
+    <be>Бясплатныя паслугі</be>
+  </entry>
+  <entry key="servicesPaidTab">
+    <ru>Платные услуги</ru>
+    <be>Платныя паслугі</be>
+  </entry>
+  <entry key="servicesRulesTitle">
+    <ru>Памятка читателю: как записаться в библиотеку</ru>
+    <be>Памятка чытачу: як запісацца ў бібліятэку</be>
+  </entry>
+
+  <entry key="contactsTitle">
+    <ru>Контакты</ru>
+    <be>Кантакты</be>
+  </entry>
+  <entry key="contactsFormTitle">
+    <ru>Задать вопрос библиотекарю</ru>
+    <be>Задаць пытанне бібліятэкару</be>
+  </entry>
+  <entry key="fieldName">
+    <ru>Имя</ru>
+    <be>Імя</be>
+  </entry>
+  <entry key="fieldLastName">
+    <ru>Фамилия</ru>
+    <be>Прозвішча</be>
+  </entry>
+  <entry key="fieldFirstName">
+    <ru>Имя</ru>
+    <be>Імя</be>
+  </entry>
+  <entry key="fieldPatronymic">
+    <ru>Отчество</ru>
+    <be>Імя па бацьку</be>
+  </entry>
+  <entry key="fieldEmail">
+    <ru>E-mail</ru>
+    <be>E-mail</be>
+  </entry>
+  <entry key="fieldPassword">
+    <ru>Пароль</ru>
+    <be>Пароль</be>
+  </entry>
+  <entry key="fieldMessage">
+    <ru>Текст сообщения</ru>
+    <be>Тэкст паведамлення</be>
+  </entry>
+  <entry key="btnSend">
+    <ru>Отправить сообщение</ru>
+    <be>Адправіць паведамленне</be>
+  </entry>
+  <entry key="footerRights">
+    <ru>© 2026 Портал «МинскЛиб», Центральная библиотека им. Янки Купалы</ru>
+    <be>© 2026 Партал «МінскЛіб», Цэнтральная бібліятэка імя Янкі Купалы</be>
+  </entry>
+</i18n>
